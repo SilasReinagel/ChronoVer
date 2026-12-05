@@ -4,7 +4,7 @@
 
 Timestamp versioning for software that moves fast.
 
-[Website](https://chronover.silas905295.chatgpt.site) · [Agent reference](https://chronover.silas905295.chatgpt.site/llms.txt)
+[Website](https://chronover.info) · [Agent reference](https://chronover.info/llms.txt)
 
 ```text
 2026.12.05.00.45.53.123
@@ -140,9 +140,9 @@ Open `http://localhost:4173`. The live timestamp example uses the visitor's cloc
 - `dist/llms-full.txt`: complete specification.
 - `dist/og.png`: 1200 × 630 social preview.
 - `dist/robots.txt` and `dist/sitemap.xml`: crawler discovery.
-- `.openai/hosting.json`: Sites deployment configuration.
+- `wrangler.jsonc`: Cloudflare Workers static assets for `chronover.info` and `www.chronover.info`.
 
-When editing this specification, synchronize `dist/llms-full.txt` and relevant website text. When moving the site, update the canonical origin in HTML, JSON-LD, the sitemap, robots file, and agent references.
+When editing this specification, synchronize `dist/llms-full.txt` and relevant website text. The canonical origin is `https://chronover.info`.
 
 ## License
 

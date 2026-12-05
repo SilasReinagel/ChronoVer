@@ -1,0 +1,13 @@
+{
+  "name": "chronover",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    { "pattern": "chronover.info", "custom_domain": true },
+    { "pattern": "www.chronover.info", "custom_domain": true }
+  ]
+}

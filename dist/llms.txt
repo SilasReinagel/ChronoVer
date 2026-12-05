@@ -24,6 +24,6 @@ Fields: four-digit year; two-digit month, day, hour, minute, second; three-digit
 ## References
 
 - [Normative specification](https://github.com/SilasReinagel/ChronoVer#specification): revision 1, assignment rules, validation, examples, and scope.
-- [Full specification text](https://chronover.silas905295.chatgpt.site/llms-full.txt): complete README in plain text.
-- [Website](https://chronover.silas905295.chatgpt.site/): human-readable introduction and timestamp example.
+- [Full specification text](https://chronover.info/llms-full.txt): complete README in plain text.
+- [Website](https://chronover.info/): human-readable introduction and timestamp example.
 - [Source repository](https://github.com/SilasReinagel/ChronoVer): MIT-licensed specification, website, and example implementation.
