@@ -1,0 +1,1 @@
+{"name":"chronover","private":true,"type":"module","scripts":{"test":"node --test","preview":"python3 -m http.server 4173 --directory dist"}}

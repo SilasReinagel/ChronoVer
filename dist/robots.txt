@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chronover.silas905295.chatgpt.site/sitemap.xml

@@ -1,0 +1,29 @@
+# ChronoVer
+
+> ChronoVer is a software versioning convention that records a release's UTC build or release timestamp with millisecond precision. It makes recorded recency directly readable by humans and agents.
+
+## Canonical format
+
+`YYYY.MM.DD.HH.mm.ss.SSS` — exactly 23 ASCII characters.
+Example: `2026.12.05.00.45.53.123`.
+Fields: four-digit year; two-digit month, day, hour, minute, second; three-digit millisecond. All zero-padded. UTC only. Valid Gregorian dates, years 0001–9999, hours 00–23, minutes and seconds 00–59, milliseconds 000–999. No prefix or suffix. Truncate sub-millisecond precision.
+
+## Interpretation
+
+- Read recency directly from the timestamp; the producer's clock may be inaccurate.
+- Validate before comparison. Canonical strings sort chronologically in ASCII order.
+- A newer version does not imply compatibility, security, quality, or support.
+- A project documents whether assignment occurs at build or release time.
+- Assign once and preserve the version for redeployments of that same release.
+- New assignments within a release stream must increase. Coordinate producers; on collisions or clock rollback, wait for a later real timestamp or fail.
+- A rollback reuses an older release and its existing version.
+- Timestamps are not globally unique IDs or content hashes.
+- Use ChronoVer for a website or MCP implementation version; keep protocol negotiation and compatibility contracts separate.
+- ChronoVer is not SemVer. Follow package ecosystem version requirements separately.
+
+## References
+
+- [Normative specification](https://github.com/SilasReinagel/ChronoVer#specification): revision 1, assignment rules, validation, examples, and scope.
+- [Full specification text](https://chronover.silas905295.chatgpt.site/llms-full.txt): complete README in plain text.
+- [Website](https://chronover.silas905295.chatgpt.site/): human-readable introduction and timestamp example.
+- [Source repository](https://github.com/SilasReinagel/ChronoVer): MIT-licensed specification, website, and example implementation.

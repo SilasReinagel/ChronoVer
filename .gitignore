@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+.site-workflow/
+.openai/local*
+*.tar.gz
