@@ -2,7 +2,7 @@
 import AppKit
 let root = URL(fileURLWithPath: FileManager.default.currentDirectoryPath).appendingPathComponent("dist")
 func color(_ hex: UInt32) -> NSColor { NSColor(srgbRed: CGFloat((hex >> 16) & 255)/255, green: CGFloat((hex >> 8) & 255)/255, blue: CGFloat(hex & 255)/255, alpha: 1) }
-let ink = color(0x171b18), paper = color(0xf8f9f7), accent = color(0xba3b14), muted = color(0x59615a)
+let ink = color(0x171b18), paper = color(0xf8f9f7), accent = color(0x245edb), muted = color(0x59615a)
 func image(_ name: String, _ width: Int, _ height: Int, draw: () -> Void) {
   let bitmap = NSBitmapImageRep(bitmapDataPlanes:nil, pixelsWide:width, pixelsHigh:height, bitsPerSample:8, samplesPerPixel:4, hasAlpha:true, isPlanar:false, colorSpaceName:.deviceRGB, bytesPerRow:width*4, bitsPerPixel:32)!
   NSGraphicsContext.saveGraphicsState()
@@ -26,7 +26,7 @@ func mark(_ size: CGFloat) {
   let c = size/64
   let p = NSBezierPath(); p.move(to:NSPoint(x:49*c,y:18*c)); p.curve(to:NSPoint(x:12*c,y:24*c),controlPoint1:NSPoint(x:34*c,y:-1*c),controlPoint2:NSPoint(x:17*c,y:6*c)); p.curve(to:NSPoint(x:50*c,y:47*c),controlPoint1:NSPoint(x:1*c,y:51*c),controlPoint2:NSPoint(x:31*c,y:69*c)); p.lineWidth=5*c; paper.setStroke();p.stroke()
   let hands = NSBezierPath();hands.move(to:NSPoint(x:32*c,y:18*c));hands.line(to:NSPoint(x:32*c,y:32*c));hands.line(to:NSPoint(x:43*c,y:38*c));hands.lineWidth=5*c;hands.stroke()
-  color(0xee7950).setFill();NSBezierPath(ovalIn:NSRect(x:46*c,y:7*c,width:12*c,height:12*c)).fill()
+  color(0x70a5ff).setFill();NSBezierPath(ovalIn:NSRect(x:46*c,y:7*c,width:12*c,height:12*c)).fill()
 }
 image("favicon.png",32,32){mark(32)}
 image("apple-touch-icon.png",180,180){mark(180)}
